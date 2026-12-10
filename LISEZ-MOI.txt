@@ -1,0 +1,9 @@
+MON PETIT JARDIN — version 1
+
+Essai : ouvrir index.html dans un navigateur. Les notes ne sont pas incluses. L'aperçu d'un fichier joint peut bloquer le JavaScript ou le stockage ; utiliser un vrai navigateur.
+
+Installation iPhone : publier les fichiers de ce dossier ensemble à la racine d'un hébergement statique HTTPS (par exemple GitHub Pages), puis ouvrir l'adresse dans Safari et utiliser Partager > Sur l'écran d'accueil. Si proposée, activer l'ouverture comme app web. L'adresse n'est pas encore créée. L'hébergement ne reçoit pas les notes ; elles restent dans le stockage du navigateur sur l'appareil, pour cette adresse. La première ouverture requiert Internet ; l'accès hors ligne dépend du cache du navigateur.
+
+Historique : choisir une date, puis compléter les rubriques souhaitées. Les modifications sont stockées automatiquement lorsque le navigateur autorise localStorage. Les champs sont facultatifs. Dans Historique et sauvegardes, exporter un fichier JSON pour conserver l'ensemble des journées, et importer ce fichier pour les restaurer. Le partage d'une journée crée un texte ou ouvre la feuille de partage du système. Aucun transfert automatique vers Google Drive ou ChatGPT. Ne pas publier les fichiers JSON contenant tes notes.
+
+Important : le stockage local peut être effacé (changement de navigateur, désinstallation, nettoyage des données). Les sauvegardes JSON sont indispensables pour conserver les notes. Ne pas stocker de données très sensibles sur un appareil partagé. Le fichier index.html ne nécessite aucune bibliothèque externe.
